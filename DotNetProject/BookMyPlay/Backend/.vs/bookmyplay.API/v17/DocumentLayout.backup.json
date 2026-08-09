@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|c:\\users\\snket\\desktop\\dotnet project\\backend\\bookmyplay.api\\bookmyplay.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|solutionrelative:bookmyplay.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|c:\\users\\snket\\desktop\\dotnet project\\backend\\bookmyplay.api\\bookmyplay.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|solutionrelative:bookmyplay.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|c:\\users\\snket\\desktop\\dotnet project\\backend\\bookmyplay.api\\bookmyplay.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|solutionrelative:bookmyplay.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|c:\\users\\snket\\desktop\\dotnet project\\backend\\bookmyplay.api\\bookmyplay.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|solutionrelative:bookmyplay.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|c:\\users\\snket\\desktop\\dotnet project\\backend\\bookmyplay.api\\bookmyplay.api\\bookmyplay.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7986A9A7-2F09-4853-9071-CCBCB133529E}|bookmyplay.API\\bookmyplay.API.csproj|solutionrelative:bookmyplay.api\\bookmyplay.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 277,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "bookmyplay.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\Data\\ApplicationDbContext.cs*",
+              "RelativeToolTip": "bookmyplay.API\\Data\\ApplicationDbContext.cs*",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T12:35:31.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "bookmyplay.API\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\Models\\User.cs",
+              "RelativeToolTip": "bookmyplay.API\\Models\\User.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T12:33:11.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\appsettings.json",
+              "RelativeDocumentMoniker": "bookmyplay.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\appsettings.json",
+              "RelativeToolTip": "bookmyplay.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-03T12:25:49.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\Program.cs",
+              "RelativeDocumentMoniker": "bookmyplay.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\Program.cs",
+              "RelativeToolTip": "bookmyplay.API\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T12:25:56.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "bookmyplay.API",
+              "DocumentMoniker": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\bookmyplay.API.csproj",
+              "RelativeDocumentMoniker": "bookmyplay.API\\bookmyplay.API.csproj",
+              "ToolTip": "C:\\Users\\Snket\\Desktop\\DotNet Project\\backend\\bookmyplay.API\\bookmyplay.API\\bookmyplay.API.csproj*",
+              "RelativeToolTip": "bookmyplay.API\\bookmyplay.API.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-03T12:18:27.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
